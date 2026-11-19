@@ -1,0 +1,26 @@
+add scooter s1 Spark 2.5 8
+add bike b1 City 4
+add helmet h1 Safe
+add dock d1 Station 10.0
+add car a1 Toyota Corolla 7
+add car a2 Toyota Corolla 5
+add car a3 Kia Rio 6
+list
+novice
+count_novice
+energy
+report
+rent a1 1234 567890
+rent a1 0012 000345
+rent a1 12x4 567890
+rent b1 1234 567890
+focus a1
+show_focus
+remove a1
+show_focus
+add car a1 Toyota Corolla 8
+show_focus
+focus a1
+show_focus
+rent a1 0000 000000
+quit

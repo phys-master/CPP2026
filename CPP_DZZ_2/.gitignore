@@ -1,0 +1,6 @@
+/build/
+/build-*/
+/physcat
+/physcat.exe
+__pycache__/
+.DS_Store
